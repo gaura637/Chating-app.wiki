@@ -1,1 +1,1 @@
-Welcome to the Chating-app wiki!
+## Welcome to the Chating-app wiki!
